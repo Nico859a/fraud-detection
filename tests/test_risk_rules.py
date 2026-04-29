@@ -15,5 +15,7 @@ def test_large_amount_adds_risk():
         "velocity_24h": 1,
         "failed_logins_24h": 0,
         "prior_chargebacks": 0,
+        "kyc_level": "full",
+        "account_age_days": 365,
     }
     assert score_transaction(tx) >= 25
